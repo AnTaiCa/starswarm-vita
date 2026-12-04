@@ -1,6 +1,6 @@
 # Star Swarm
 
-**A Galaga-style arcade shooter for PS Vita: 20 bosses, 25 locations, a pilot's log and online races.**
+**A Galaga-style arcade shooter for PS Vita: 20 bosses, 25 locations, Arcade, Boss Parade and Shooting Gallery modes, a pilot's log and online races.**
 
 [**⬇ Download the latest StarSwarm.vpk**](https://github.com/AnTaiCa/starswarm-vita/releases/latest/download/StarSwarm.vpk) · [All releases](https://github.com/AnTaiCa/starswarm-vita/releases)
 
@@ -20,11 +20,16 @@ Star Swarm is an arcade shoot 'em up in the spirit of Galaga, made from scratch 
 | Star Eater at the event horizon | The Architect's workshop |
 | ![Garage 51](screenshots/07_garage.png) | ![Pilot's Log](screenshots/08_pilots_log.png) |
 | Garage 51 upgrades your ship | The Pilot's Log |
-| ![Flight over Mars](screenshots/10_mars.png) | |
-| A flight over Mars | |
+| ![Flight over Mars](screenshots/10_mars.png) | ![Dual fighter](screenshots/13_dual_fighter.png) |
+| A flight over Mars | Your rescued ship flies alongside: a dual fighter |
+| ![Shooting Gallery](screenshots/12_gallery.png) | |
+| Shooting Gallery: «Friendly Fire» | |
 
 ## Features
 
+- **Four modes**: Classic (endless), **Arcade** (25 waves, 5 random bosses, about 20 minutes, with an ending), **Boss Parade** (all 20 bosses in a row) and **Shooting Gallery** (5 rounds, three variants: Five Rounds, Sharpshooter, Friendly Fire). In Arcade and Boss Parade your gun overheats between bosses: dodge the swarm in a rally, with a score multiplier up to x4.
+- **Ship capture, as in Galaga**: a commander's tractor beam can take your ship. Shoot the commander while it dives to get the ship back and fly as a dual fighter.
+- **19 medals** on an award board and 8 ship paints to unlock. Continue after Game Over, or Save & Quit at any wave.
 - **20 bosses**, each with its own flight path, weapons and death animation. At 40% energy they get angry and change tactics. Some fight in their own arenas: inside the Omega Core's reactor, in front of the Star Eater's black hole, in the Architect's workshop.
 - **15 enemy types**: snipers, wasps, healers, splitters, guards with energy shields, ghosts and more, in 22 formations.
 - **7 weapons, 5 defences** (shield, shadow twin, ball lightning, wingmen, reflector) and **6 special weapons**: nuke, grenades, drones, Tesla chain lightning, EMP and a black hole.
@@ -57,7 +62,7 @@ Saves are in `ux0:data/STSW00001/`. Installing a new version over the old one ke
 
 ## Русский
 
-Аркадный шутер в духе Galaga для PS Vita: 20 боссов, 25 локаций, журнал пилота, онлайн-рекорды и гонки. Игра на русском и английском, язык — как у консоли (меняется в настройках).
+Аркадный шутер в духе Galaga для PS Vita: 20 боссов, 25 локаций, режимы Аркада, Парад боссов и Тир, захват корабля и сдвоенный корабль, 19 медалей, журнал пилота, онлайн-рекорды и гонки. Игра на русском и английском, язык — как у консоли (меняется в настройках).
 
 Установка: скачай `StarSwarm.vpk` из [последнего релиза](https://github.com/AnTaiCa/starswarm-vita/releases/latest), скопируй на Vita и установи в VitaShell. Новая версия ставится поверх старой, пилоты и рекорды сохраняются.
 
