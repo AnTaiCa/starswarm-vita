@@ -12,18 +12,20 @@ Star Swarm is an arcade shoot 'em up in the spirit of Galaga, made from scratch 
 
 | | |
 |---|---|
-| ![Over the ISS](screenshots/02_iss.png) | ![Solar power station](screenshots/03_solar_station.png) |
+| ![Game modes](screenshots/02_modes.png) | ![Rally](screenshots/14_rally.png) |
+| Four game modes | A rally between bosses: the gun is overheated, dodge! |
+| ![Dual fighter](screenshots/13_dual_fighter.png) | ![Shooting Gallery](screenshots/12_gallery.png) |
+| Your rescued ship flies alongside: a dual fighter | Shooting Gallery: «Friendly Fire» |
+| ![Over the ISS](screenshots/03_iss.png) | ![Solar power station](screenshots/04_solar_station.png) |
 | Above Earth, past the ISS | A solar power station |
-| ![Tesla chain lightning](screenshots/04_tesla.png) | ![Omega Core boss](screenshots/05_boss_omega_core.png) |
-| Tesla chain lightning | Omega Core in its reactor |
-| ![Star Eater boss](screenshots/06_boss_star_eater.png) | ![The Architect boss](screenshots/11_boss_architect.png) |
-| Star Eater at the event horizon | The Architect's workshop |
-| ![Garage 51](screenshots/07_garage.png) | ![Pilot's Log](screenshots/08_pilots_log.png) |
-| Garage 51 upgrades your ship | The Pilot's Log |
-| ![Flight over Mars](screenshots/10_mars.png) | ![Dual fighter](screenshots/13_dual_fighter.png) |
-| A flight over Mars | Your rescued ship flies alongside: a dual fighter |
-| ![Shooting Gallery](screenshots/12_gallery.png) | |
-| Shooting Gallery: «Friendly Fire» | |
+| ![Flight over Mars](screenshots/05_mars.png) | ![Tesla chain lightning](screenshots/06_tesla.png) |
+| A flight over Mars | Tesla chain lightning |
+| ![Omega Core boss](screenshots/07_boss_omega_core.png) | ![Star Eater boss](screenshots/08_boss_star_eater.png) |
+| Omega Core in its reactor | Star Eater at the event horizon |
+| ![The Architect boss](screenshots/09_boss_architect.png) | ![Garage 51](screenshots/10_garage.png) |
+| The Architect's workshop | Garage 51 pulls your ship in for an upgrade |
+| ![Pilot's Log](screenshots/11_pilots_log.png) | ![Award board](screenshots/15_award_board.png) |
+| The Pilot's Log | The award board: 19 medals and ship paints |
 
 ## Features
 
